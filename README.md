@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Animated banner: data flows from raw data through Ingest, Validate, Retrieve, Generate and Serve, with the tools I use at each stage">
+</p>
+
 ## Hi, I'm Sanjay 👋
 
 **Data & AI Engineer** · MSc Data Science & Artificial Intelligence, Queen's University Belfast (Dec 2026) · Belfast, UK
