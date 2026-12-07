@@ -12,7 +12,6 @@ I build data and AI systems people can trust. Whether it's a pipeline feeding a 
 [![Email](https://img.shields.io/badge/Email-kaharsay2%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:kaharsay2@gmail.com)
 
 - 🎓 MSc Data Science & AI at **Queen's University Belfast**. B.Tech Information Technology, Chennai
-- 📜 **Java Programming Certification**, Besant Technologies (core Java, MySQL schema design, SQL tuning)
 - 🔭 Looking for **graduate roles in data engineering, data reliability, ML engineering and AI product teams**, starting **January 2027**. Based in Belfast, open to relocation across the UK, Ireland and Europe
 - 🛠️ Currently building a **secure multi-modal RAG agent** over SEC 10-K filings (text, tables and charts) with page-level citations, role-based access control and a golden-set evaluation harness
 
