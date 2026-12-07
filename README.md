@@ -4,7 +4,7 @@
 
 ## Hi, I'm Sanjay 👋
 
-**Data & AI Engineer** · MSc Data Science & Artificial Intelligence, Queen's University Belfast (Dec 2026) · Belfast, UK
+**Data & AI Engineer** · MSc Data Science & Artificial Intelligence, Queen's University Belfast (Jan 2027) · Belfast, UK
 
 I build data and AI systems people can trust. Whether it's a pipeline feeding a dashboard or an LLM answering questions, I care about the same things: the output should be **correct, traceable and tested**.
 
@@ -12,7 +12,7 @@ I build data and AI systems people can trust. Whether it's a pipeline feeding a 
 [![Email](https://img.shields.io/badge/Email-kaharsay2%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:kaharsay2@gmail.com)
 
 - 🎓 MSc Data Science & AI at **Queen's University Belfast**. B.Tech Information Technology, Chennai
-- 💼 Previously **Java Developer Intern** at Besant Technologies (MySQL schemas, SQL tuning, data-integrity tests)
+- 📜 **Java Programming Certification**, Besant Technologies (core Java, MySQL schema design, SQL tuning)
 - 🔭 Looking for **graduate roles in data engineering, data reliability, ML engineering and AI product teams**, starting **January 2027**. Based in Belfast, open to relocation across the UK, Ireland and Europe
 - 🛠️ Currently building a **secure multi-modal RAG agent** over SEC 10-K filings (text, tables and charts) with page-level citations, role-based access control and a golden-set evaluation harness
 
